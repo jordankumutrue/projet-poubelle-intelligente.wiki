@@ -1,0 +1,1 @@
+![](https://github.com/jordankumutrue/projet-poubelle-intelligente/blob/main/1876.jpg)
